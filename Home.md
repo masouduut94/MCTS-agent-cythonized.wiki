@@ -27,6 +27,8 @@ The image above shows the Cython framework. Obviously number of simulations show
 
 Video Tutorial
 
+Meet the video tutorial for running the game in [here](https://youtu.be/MNA5cokYwLs)
+
 # Requirements
 1- Operational System: linux (ubuntu is preferable)
 
